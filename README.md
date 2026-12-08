@@ -1,4 +1,8 @@
-# PGP Key Type Detector
+# PGPKeyTypeDetector
+
+Tells whether a PEM-encoded key is RSA or ECC, public or private. Go.
+
+`systems` · `Go` · [bok1c4.com](https://bok1c4.com/#work)
 
 ## Overview
 PGP Key Type Detector is a Go-based tool designed to detect the type of PGP keys. The program can identify whether the provided key is:
